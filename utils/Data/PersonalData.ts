@@ -1,0 +1,26 @@
+export const personalData = {
+  name: "Harshavardhan G",
+  profile: "/profile.jpeg",
+  designation: "AI & Full Stack Engineer",
+  designationAlternateWords: [
+    "Developer.",
+    "Engineer.",
+    "Architect.",
+    "Innovator.",
+    "Creator.",
+  ],
+  description:
+    "I’m Harshavardhan G, a dedicated AI & ML Engineer specializing in building intelligent applications, scalable web systems, and impactful tech communities. I build full‑stack websites and craft responsive, user-centric interfaces. Passionate about continuous learning, I stay at the forefront of emerging technologies to deliver scalable, maintainable solutions that exceed expectations.",
+  email: "harsha17jul4@gmail.com",
+  phone: "+91 8431641257",
+  address: "Bengaluru, India",
+  github: "https://github.com/harsh17-ops",
+  facebook: "",
+  Instagram: "",
+  linkedIn: "https://www.linkedin.com/in/harshavardhang17/",
+  twitter: "https://x.com/Gharsha_tweets",
+  stackOverflow: "",
+  devUsername: "Harshavardhan G",
+  leetcode: "",
+  resume: "/Harshavardhangresume.pdf",
+};
